@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Can shop</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Top Announcement Bar -->
+    <div class="announcement-bar text-center text-white">
+        <div class="container d-flex justify-content-center align-items-center gap-2">
+            <i class="bi bi-truck fs-6"></i>
+            <span class="announcement-text">
+                Free delivery on orders above <strong>₹999</strong>
+            </span>
+            <button class="btn-close btn-close-white ms-3 d-none d-md-inline" aria-label="Close"></button>
+        </div>
+    </div>
+    <!-- Header / Navbar -->
+    <nav class="navbar navbar-expand-lg can-navbar sticky-top">
+        <div class="container-fluid px-4">
+
+            <!-- Left: Back + Logo -->
+            <div class="d-flex align-items-center gap-3">
+                <a href="#" class="text-white fs-5">
+                    <i class="bi bi-arrow-left"></i>
+                </a>
+
+                <!-- Logo Image -->
+                <a class="navbar-brand p-0" href="#">
+                    <img src="./image/logo.png" alt="CAN SHOP" height="32">
+                </a>
+            </div>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menu -->
+            <div class="collapse navbar-collapse justify-content-end" id="mainNavbar">
+                <ul class="navbar-nav align-items-lg-center gap-lg-2 mt-3 mt-lg-0">
+
+                    <li class="nav-item">
+                        <a class="nav-link active shop-btn" href="#">
+                            <i class="bi bi-bag"></i> Shop
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <i class="bi bi-grid"></i> Categories
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <i class="bi bi-cart3"></i> Cart
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link login-btn" href="#">
+                            <i class="bi bi-person"></i> Login
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <section class="can-hero">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-9 text-center">
+
+                    <h1 class="hero-title">
+                        All products and services from a variety of businesses in one place
+                    </h1>
+
+                    <p class="hero-subtitle">
+                        Discover, compare, and shop from trusted local and global sellers with ease.
+                    </p>
+
+                    <!-- Search Bar -->
+                    <form class="hero-search mt-4">
+                        <div class="input-group input-group-lg">
+                            <span class="input-group-text">
+                                <i class="bi bi-search"></i>
+                            </span>
+                            <input type="search" class="form-control"
+                                placeholder="Search products, services, brands...">
+                            <button class="btn btn-search" type="submit">
+                                Search
+                            </button>
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Product Category Section -->
+    <section class="can-product-section">
+        <div class="container-fluid px-4">
+
+            <!-- Section Header -->
+            <div class="section-header mb-4">
+                <div class="d-flex justify-content-between align-items-start flex-wrap gap-2">
+                    <div>
+                        <h4 class="section-title">CandyMan</h4>
+                        <p class="section-subtitle">
+                            Explore a delightful range of candies, chocolates, and sweet treats crafted to satisfy every
+                            craving.
+                        </p>
+                    </div>
+
+                    <a href="#" class="view-all-link">
+                        View all <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Product Row -->
+            <div class="row g-4">
+
+                <!-- Product Card -->
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="./image/Candyman/CandyManLollipops.png" alt="">
+                        </div>
+                        <div class="product-body">
+                            <h6 class="product-title">CandyMan Lollipops</h6>
+                            <p class="product-desc">Classic candy lollipops with rich flavors.</p>
+                            <div class="product-footer">
+                                <span class="price">$4.99</span>
+                                <button class="btn btn-add p-2">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card -->
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="./image/Candyman/CandymanChocolates.png" alt="">
+                        </div>
+                        <div class="product-body">
+                            <h6 class="product-title">CandyMan Chocolates</h6>
+                            <p class="product-desc">Smooth artisan milk chocolates.</p>
+                            <div class="product-footer">
+                                <span class="price">$8.99</span>
+                                <button class="btn btn-add p-2">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card -->
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="./image/Candyman/CandymanGummies.png" alt="">
+                        </div>
+                        <div class="product-body">
+                            <h6 class="product-title">CandyMan Gummies</h6>
+                            <p class="product-desc">Soft, fruity gummies loved by all ages.</p>
+                            <div class="product-footer">
+                                <span class="price">$6.49</span>
+                                <button class="btn btn-add p-2">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Optional 4th Card -->
+                <div class="col-xl-3 col-lg-4 col-md-6 d-none d-xl-block">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="./image/Candyman/CandyGiftBox.png" alt="">
+                        </div>
+                        <div class="product-body">
+                            <h6 class="product-title">Candy Gift Box</h6>
+                            <p class="product-desc">A premium assortment for gifting.</p>
+                            <div class="product-footer">
+                                <span class="price">$12.99</span>
+                                <button class="btn btn-add p-2">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Chain Games Section -->
+    <section class="chain-product-section">
+        <div class="container-fluid px-4">
+
+            <!-- Header -->
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h4 class="section-title">Chain Games</h4>
+                <a href="#" class="view-all-link">
+                    View All <i class="bi bi-arrow-right"></i>
+                </a>
+            </div>
+
+            <!-- Cards -->
+            <div class="row g-4">
+
+                <!-- Card 1 -->
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="chain-card">
+                        <span class="price-badge">$85.00</span>
+
+                        <div class="chain-image">
+                            <img src="./image/ChainGames/TeamJersey.png" alt="">
+                        </div>
+
+                        <div class="chain-body">
+                            <h6 class="product-title">Team Jersey</h6>
+                            <p class="product-desc">Official Chain Games jersey</p>
+                            <span class="brand-text">CHAIN GAMES</span>
+
+                            <button class="btn btn-add w-100 mt-3">
+                                <i class="bi bi-cart me-1"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="chain-card">
+                        <span class="price-badge">$500.00</span>
+
+                        <div class="chain-image">
+                            <img src="./image/ChainGames/VIpPackage.png" alt="">
+                        </div>
+
+                        <div class="chain-body">
+                            <h6 class="product-title">VIP Package</h6>
+                            <p class="product-desc">Premium VIP experience</p>
+                            <span class="brand-text">CHAIN GAMES</span>
+
+                            <button class="btn btn-add w-100 mt-3">
+                                <i class="bi bi-cart me-1"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="chain-card">
+                        <span class="price-badge">$150.00</span>
+
+                        <div class="chain-image">
+                            <img src="./image/ChainGames/ChainGamesTicket.png" alt="">
+                        </div>
+
+                        <div class="chain-body">
+                            <h6 class="product-title">Chain Games Ticket</h6>
+                            <p class="product-desc">Event admission ticket</p>
+                            <span class="brand-text">CHAIN GAMES</span>
+
+                            <button class="btn btn-add w-100 mt-3">
+                                <i class="bi bi-cart me-1"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="chain-card">
+                        <span class="price-badge">$150.00</span>
+
+                        <div class="chain-image">
+                            <img src="./image/ChainGames/TeamJersey.png" alt="">
+                        </div>
+
+                        <div class="chain-body">
+                            <h6 class="product-title">Chain Games Ticket</h6>
+                            <p class="product-desc">Event admission ticket</p>
+                            <span class="brand-text">CHAIN GAMES</span>
+
+                            <button class="btn btn-add w-100 mt-3">
+                                <i class="bi bi-cart me-1"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cocktail App Section -->
+    <section class="cocktail-section">
+        <div class="container-fluid px-4">
+
+            <!-- Header -->
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <div>
+                    <h4 class="section-title">Cocktail App</h4>
+                    <p class="section-subtitle">
+                        Discover premium tools, recipes, and essentials crafted for cocktail lovers.
+                    </p>
+                </div>
+
+                <a href="#" class="view-all-link">
+                    View All <i class="bi bi-arrow-right"></i>
+                </a>
+            </div>
+
+            <!-- Products -->
+            <div class="row g-4">
+
+                <!-- Card 1 -->
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="cocktail-card">
+                        <span class="price-badge">$35.00</span>
+                        <div class="cocktail-image">
+                            <img src="./image/CocktailApp/CocktailRecipeBook.png" alt="">
+                        </div>
+                        <div class="cocktail-body">
+                            <h6 class="product-title">Cocktail Recipe Book</h6>
+                            <p class="product-desc">Premium cocktail guide</p>
+                            <span class="brand-text">COCKTAIL APP</span>
+                            <button class="btn btn-add w-100 mt-3">
+                                <i class="bi bi-cart me-1"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="cocktail-card">
+                        <span class="price-badge">$89.00</span>
+                        <div class="cocktail-image">
+                            <img src="./image/CocktailApp/BarToolSet.png" alt="">
+                        </div>
+                        <div class="cocktail-body">
+                            <h6 class="product-title">Bar Tool Set</h6>
+                            <p class="product-desc">Professional mixing kit</p>
+                            <span class="brand-text">COCKTAIL APP</span>
+                            <button class="btn btn-add w-100 mt-3">
+                                <i class="bi bi-cart me-1"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="cocktail-card">
+                        <span class="price-badge">$50.00</span>
+                        <div class="cocktail-image">
+                            <img src="./image/CocktailApp/JackDaniels0.7.png" alt="">
+                        </div>
+                        <div class="cocktail-body">
+                            <h6 class="product-title">Jack Daniels 0.7</h6>
+                            <p class="product-desc">0.7L premium whiskey bottle</p>
+                            <span class="brand-text">COCKTAIL APP</span>
+                            <button class="btn btn-add w-100 mt-3">
+                                <i class="bi bi-cart me-1"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 (NEW) -->
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="cocktail-card highlight-card">
+                        <span class="price-badge">$25.00</span>
+                        <div class="cocktail-image">
+                            <img src="./image/CocktailApp/CocktailGlassSet.png" alt="">
+                        </div>
+                        <div class="cocktail-body">
+                            <h6 class="product-title">Cocktail Glass Set</h6>
+                            <p class="product-desc">Elegant glasses for perfect serves</p>
+                            <span class="brand-text">COCKTAIL APP</span>
+                            <button class="btn btn-add w-100 mt-3">
+                                <i class="bi bi-cart me-1"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+        </div>
+    </section>
+
+
+    <!-- Coco's Grapes Section -->
+    <section class="grapes-section">
+        <div class="container-fluid px-4">
+
+            <!-- Header -->
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <div>
+                    <h4 class="section-title">Coco's Grapes</h4>
+                    <p class="section-subtitle">
+                        Curated wine experiences crafted for true connoisseurs.
+                    </p>
+                </div>
+
+                <a href="#" class="view-all-link">
+                    View All <i class="bi bi-arrow-right"></i>
+                </a>
+            </div>
+
+            <!-- Products -->
+            <div class="row g-4">
+
+                <!-- Card 1 -->
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="grapes-card">
+                        <span class="price-badge">$75.00</span>
+                        <div class="grapes-image">
+                            <img src="./image/Coco'sGrapes/Coco'sReserveWine.png" alt="">
+                        </div>
+                        <div class="grapes-body">
+                            <h6 class="product-title">Coco's Reserve Wine</h6>
+                            <p class="product-desc">Premium aged red wine</p>
+                            <span class="brand-text">COCO'S GRAPES</span>
+                            <button class="btn btn-add w-100 mt-3">
+                                <i class="bi bi-cart me-1"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="grapes-card highlight-card">
+                        <span class="price-badge">$150.00</span>
+                        <div class="grapes-image">
+                            <img src="./image/Coco'sGrapes/WineClubMembership.png" alt="">
+                        </div>
+                        <div class="grapes-body">
+                            <h6 class="product-title">Wine Club Membership</h6>
+                            <p class="product-desc">Monthly wine delivery</p>
+                            <span class="brand-text">COCO'S GRAPES</span>
+                            <button class="btn btn-add w-100 mt-3">
+                                <i class="bi bi-cart me-1"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="grapes-card">
+                        <span class="price-badge">$60.00</span>
+                        <div class="grapes-image">
+                            <img src="./image/Coco'sGrapes/WineTastingTour.png" alt="">
+                        </div>
+                        <div class="grapes-body">
+                            <h6 class="product-title">Wine Tasting Tour</h6>
+                            <p class="product-desc">Guided vineyard experience</p>
+                            <span class="brand-text">COCO'S GRAPES</span>
+                            <button class="btn btn-add w-100 mt-3">
+                                <i class="bi bi-cart me-1"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 (NEW) -->
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="grapes-card">
+                        <span class="price-badge">$45.00</span>
+                        <div class="grapes-image">
+                            <img src="./image/Coco'sGrapes/WineStarterKit.png" alt="">
+                        </div>
+                        <div class="grapes-body">
+                            <h6 class="product-title">Wine Starter Kit</h6>
+                            <p class="product-desc">Essential tools for wine lovers</p>
+                            <span class="brand-text">COCO'S GRAPES</span>
+                            <button class="btn btn-add w-100 mt-3">
+                                <i class="bi bi-cart me-1"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+
+        </div>
+    </section>
+
+    <!-- Double Dragon Section -->
+    <section class="dragon-section">
+        <div class="container-fluid px-4">
+
+            <!-- Header -->
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <div>
+                    <h4 class="section-title">Double Dragon</h4>
+                    <p class="section-subtitle">
+                        Premium cycling gear, bikes, and professional services for serious riders.
+                    </p>
+                </div>
+
+                <a href="#" class="view-all-link">
+                    View All <i class="bi bi-arrow-right"></i>
+                </a>
+            </div>
+
+            <!-- Products -->
+            <div class="row g-4">
+
+                <!-- Card 1 -->
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="dragon-card highlight-card">
+                        <span class="price-badge">$2500.00</span>
+                        <div class="dragon-image">
+                          <img src="./image/DoubleDragon/DoubleDragonMTB.png" alt="">
+                        </div>
+                        <div class="dragon-body">
+                            <h6 class="product-title">Double Dragon MTB</h6>
+                            <p class="product-desc">Custom mountain bike</p>
+                            <span class="brand-text">DOUBLE DRAGON</span>
+                            <button class="btn btn-add w-100 mt-3">
+                                <i class="bi bi-cart me-1"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="dragon-card">
+                        <span class="price-badge">$120.00</span>
+                        <div class="dragon-image">
+                            <img src="./image/DoubleDragon/BikeService.png" alt="">
+                        </div>
+                        <div class="dragon-body">
+                            <h6 class="product-title">Bike Service</h6>
+                            <p class="product-desc">Full tune-up service</p>
+                            <span class="brand-text">DOUBLE DRAGON</span>
+                            <button class="btn btn-add w-100 mt-3">
+                                <i class="bi bi-cart me-1"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="dragon-card">
+                        <span class="price-badge">$180.00</span>
+                        <div class="dragon-image">
+                             <img src="./image/DoubleDragon/BikeService.png" alt="">
+                        </div>
+                        <div class="dragon-body">
+                            <h6 class="product-title">Cycling Gear Set</h6>
+                            <p class="product-desc">Helmet, gloves, pads</p>
+                            <span class="brand-text">DOUBLE DRAGON</span>
+                            <button class="btn btn-add w-100 mt-3">
+                                <i class="bi bi-cart me-1"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 (NEW) -->
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="dragon-card">
+                        <span class="price-badge">$95.00</span>
+                        <div class="dragon-image">
+                            <img src="./image/DoubleDragon/PerformanceUpgrade.png" alt="">
+                        </div>
+                        <div class="dragon-body">
+                            <h6 class="product-title">Performance Upgrade</h6>
+                            <p class="product-desc">Chain, brakes, tuning kit</p>
+                            <span class="brand-text">DOUBLE DRAGON</span>
+                            <button class="btn btn-add w-100 mt-3">
+                                <i class="bi bi-cart me-1"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+
+        </div>
+    </section>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
